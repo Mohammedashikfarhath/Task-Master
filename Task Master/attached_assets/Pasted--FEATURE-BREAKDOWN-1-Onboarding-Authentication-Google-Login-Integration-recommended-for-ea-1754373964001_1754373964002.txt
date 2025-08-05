@@ -1,0 +1,92 @@
+🗂️ FEATURE BREAKDOWN
+1. 🔐 Onboarding & Authentication
+Google Login Integration (recommended for ease across platforms)
+
+Flutter: firebase_auth + google_sign_in
+
+React Native: @react-native-google-signin/google-signin
+
+Error Handling: Display snackbar/toast for login failure, invalid credentials, or denied permissions
+
+2. 📋 Task Management (CRUD)
+Fields:
+
+title: String
+
+description: String
+
+dueDate: DateTime
+
+status: open | complete
+
+Operations:
+
+Create task (via FAB)
+
+Read/List tasks (with filters and tabs)
+
+Update task (via modal or new screen)
+
+Mark as complete (checkbox, swipe, or button)
+
+Delete task (swipe or trash icon)
+
+Storage: Local state (e.g., useState, Redux, Provider, or Riverpod in Flutter).
+Optional: add localStorage/AsyncStorage for persistence.
+
+3. 🎨 User Experience (UI/UX)
+Design: Clean, responsive layout, platform-friendly UI
+
+Key Elements:
+
+Tabs: All | Completed | Pending
+
+Search bar
+
+Filters: By due date, category, or priority (optional)
+
+FAB (Floating Action Button) to add task
+
+No tasks view (empty state message + illustration)
+
+Smooth animations on task insertion/deletion/completion
+
+4. 🎁 Polish & Extras
+Pull to Refresh: Use RefreshIndicator (Flutter) / RefreshControl (React Native)
+
+Swipe to Delete: Use swipe gestures to show delete button
+
+Crash Reporting:
+
+Firebase Crashlytics (Recommended)
+
+Setup with Firebase console
+
+Easy integration for logs, errors, and crashes
+
+5. 🧠 Smart Assistant Tasks (Innovation)
+AI-Powered Task Categorization
+
+Simple local NLP logic using keyword matching:
+
+“Exam tomorrow” → Tag: study
+
+“Meeting with boss” → Tag: work
+
+Offline suggestion logic:
+
+Use basic condition checks in description to assign categories
+
+Smart Reminders:
+
+Highlight tasks with urgent due dates
+
+Optional: Local push notifications for due dates (with flutter_local_notifications / notifee)
+
+Filter by Category (auto-detected or user-assigned)
+
+Voice Input (Optional but nice):
+
+Flutter: speech_to_text package
+
+React Native: react-native-voice
